@@ -1,0 +1,45 @@
+# External reference sources used for conceptual benchmarking of synthetic data
+
+# Productivity and task behavior
+Asana Anatomy of Work Report
+https://asana.com/resources/anatomy-of-work
+
+Atlassian Agile Guide
+https://www.atlassian.com/agile
+
+Jira Issue Tracking Templates
+https://www.atlassian.com/software/jira/templates
+
+# Public issue trackers and task naming patterns
+GitHub Public Issues
+https://github.com/issues
+
+GitHub Trending Repositories
+https://github.com/trending
+
+# Team structure and organizational design
+Amazon Two-Pizza Team Concept
+https://aws.amazon.com/executive-insights/content/two-pizza-teams/
+
+McKinsey Team Effectiveness Articles
+https://www.mckinsey.com/capabilities/people-and-organizational-performance
+
+Deloitte Work and Productivity Insights
+https://www2.deloitte.com/global/en/pages/human-capital.html
+
+# Synthetic data and simulation references
+Gartner Synthetic Data Research
+https://www.gartner.com/en/information-technology/insights/synthetic-data
+
+OpenAI Environment Design and RL Blog
+https://openai.com/research
+
+DeepMind Reinforcement Learning Research
+https://deepmind.com/research
+
+# Asana templates and workflows
+Asana Project Templates
+https://asana.com/templates
+
+Asana Community Forum
+https://forum.asana.com
